@@ -1,2 +1,2 @@
 # CLI-TODO
-CLI stands for Command Line Interface. A CLI Todo app allows you to:  Add tasks  Edit tasks  Delete tasks  Toggle tasks as done/undone  List all tasks  All of this is done through terminal commands instead of clicking buttons.
+A CLI Todo app lets you manage tasks (add, edit, delete, toggle, list) directly from the terminal using commands instead of a graphical interface.
